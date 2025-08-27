@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 202 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Message bubble">
+<g id="Vector">
+<path d="M7.39784 0C7.39784 0 2.40392 0 1.13145 0C-0.14103 0 -0.435132 1.3055 0.739816 2.611C1.91476 3.9165 6.96323 8.26817 7.39784 9.57367C7.83246 10.8792 7.39784 0 7.39784 0Z" fill="var(--fill-0, #F2F2F7)"/>
+<path d="M12.6201 0H7.39784L7.39814 10.444H12.6201V0Z" fill="var(--fill-0, #F2F2F7)"/>
+<path d="M7.39814 10.444H12.6201L12.6198 47.9253H7.39784L7.39814 10.444Z" fill="var(--fill-0, #F2F2F7)"/>
+<path d="M12.6198 54.0177C10.444 54.0177 7.39784 52.277 7.39784 47.9253H12.6198V54.0177Z" fill="var(--fill-0, #F2F2F7)"/>
+</g>
+<g id="Bubble right">
+<path d="M12.6201 0H196.323C199.208 0 201.545 2.33797 201.545 5.222V48.7957C201.545 51.6797 199.208 54.0177 196.323 54.0177H12.6201V0Z" fill="var(--fill-0, #F2F2F7)"/>
+</g>
+</g>
+</svg>
